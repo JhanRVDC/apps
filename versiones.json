@@ -1,0 +1,24 @@
+{
+ "cuentas": {
+  "version": "1.1",
+  "codigo": 2,
+  "fecha": "2026-12-27",
+  "apk": "apk/Mis-cuentas.apk",
+  "novedades": [
+   "Enlazar dos móviles sin tener que preparar nada.",
+   "Los cambios de un móvil salen en el otro."
+  ]
+ },
+ "menu": {
+  "version": "1.6",
+  "codigo": 7,
+  "fecha": "2026-12-27",
+  "apk": "apk/Menu-semanal.apk",
+  "novedades": [
+   "Platos favoritos, que salen más a menudo.",
+   "Mandar el menú como imagen.",
+   "La lista dice cuánto trae cada pack.",
+   "Tutorial al abrirla por primera vez."
+  ]
+ }
+}
