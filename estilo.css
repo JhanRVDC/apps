@@ -19,3 +19,5 @@ section{padding-block:52px}.dos{display:grid;grid-template-columns:repeat(2,minm
 .ojo{margin-top:18px;padding:14px 18px;border-radius:10px;max-width:58ch;background:#fdeeb8;color:#1b1810}.hoja-m .ojo{background:#dcefe2;color:#17231b}
 #dudas{max-width:1180px;margin:auto}#dudas h3{margin-top:26px}#dudas p{margin-top:4px;max-width:66ch}footer{padding-block:28px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
 @media(max-width:760px){#apps,.dos,.fichas,.tema{grid-template-columns:minmax(0,1fr)}.tema{padding-block:36px}.tema img{width:min(280px,80%);margin:auto}}
+
+#seguridad{border-top:1px solid var(--line)}#seguridad>p{margin-top:8px;max-width:66ch;color:var(--soft)}#seguridad .dos{margin-top:26px}#seguridad img{width:100%;height:auto;border-radius:10px;margin-top:14px}.huella{font-family:monospace;font-size:13px;overflow-wrap:anywhere;margin-top:10px;color:var(--soft)}
